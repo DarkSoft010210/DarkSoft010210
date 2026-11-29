@@ -1,15 +1,16 @@
 <div align="center">
 
-# DarkSoft010210 — Python & C++ Developer
-### Telegram Bots & Mini Apps • AI / RAG Agents • Web Scrapers • API / CRM Automation • Linux VPS
+# DarkSoft010210 — Python & C++ Freelance Developer
+### Telegram & Discord Bots • Telegram Mini Apps • AI / RAG Agents • Scrapers • n8n / CRM • Web MVPs • Linux VPS
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-17%2F20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots_%26_TMA-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Discord](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright_%26_Scrapy-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n_%26_CRM-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker_%26_VPS-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%26_SQLite-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **[English](#english) · [Русский](#русский)**
 
@@ -17,47 +18,36 @@
 
 ---
 
-## Featured Public Repositories / Витрина проектов
+## Full Project Showcase Catalog / Полный каталог проектов по категориям заказов
 
-| Repository | What It Demonstrates | Core Stack |
+Every category below links directly to a **real, runnable, unit-tested repository**:
+
+| Service Category / Категория | Public Repository | Highlights & Tech Stack |
 |---|---|---|
-| [**`telegram-lead-monitor-crm`**](https://github.com/DarkSoft010210/telegram-lead-monitor-crm) | **Production project:** 24/7 multi-source lead collector (30+ sources), dual SHA-256 SQLite dedup, 2-stage LLM scoring & interactive Telegram Bot CRM | `Python`, `httpx`, `BS4`, `SQLite`, `OpenRouter/LLM`, `Telegram Bot API`, `systemd`, `pytest` |
-| [**`ai-rag-telegram-assistant`**](https://github.com/DarkSoft010210/ai-rag-telegram-assistant) | **Reference implementation:** AI/RAG knowledge-base support bot + FastAPI backend + Telegram Mini App (TMA) storefront with `initData` HMAC auth & payment webhooks | `Python`, `FastAPI`, `aiogram 3`, `RAG`, `Telegram Mini App (HTML/JS)`, `Docker`, `Nginx/SSL` |
-| [**`price-monitor-automation`**](https://github.com/DarkSoft010210/price-monitor-automation) | **Reference implementation:** Async web scraper + price-drop alert engine + n8n/CRM webhook router (AmoCRM/Bitrix24/Notion/Sheets) + C++17 fast CSV deduplicator | `Python`, `C++17`, `httpx`, `Playwright`, `BS4`, `Webhooks`, `n8n`, `Docker`, `cron` |
+| **Lead Monitor + Telegram CRM** *(Production)* | [**`telegram-lead-monitor-crm`**](https://github.com/DarkSoft010210/telegram-lead-monitor-crm) | 30+ sources, SQLite dual SHA-256 dedup, 2-stage LLM scoring + 429 cooldown, inline CRM bot (`pytest`: 7 passed) |
+| **Telegram Shop + Payments** | [**`telegram-shop-yookassa-bot`**](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot) | `aiogram 3` order engine, YooKassa / SBP / Crypto idempotent webhooks, CSV/Sheets export (`pytest`: 1 passed) |
+| **AI / RAG + Telegram Mini App** | [**`ai-rag-telegram-assistant`**](https://github.com/DarkSoft010210/ai-rag-telegram-assistant) | FastAPI RAG retriever, Telegram WebApp (`initData` HMAC-SHA256), signed webhooks, Nginx/SSL (`pytest`: 3 passed) |
+| **Discord Community Bot** | [**`discord-community-moderation-bot`**](https://github.com/DarkSoft010210/discord-community-moderation-bot) | `discord.py` slash commands, sliding-window anti-spam guard, SQLite warnings & tickets (`pytest`: 2 passed) |
+| **Web Scrapers & C++17 Data** | [**`price-monitor-automation`**](https://github.com/DarkSoft010210/price-monitor-automation) | Marketplace price/stock monitor, AmoCRM/Notion adapters, C++17 streaming deduplicator (`pytest`: 2 passed) |
+| **Browser Bots & Auto-Posters** | [**`browser-automation-playwright-kit`**](https://github.com/DarkSoft010210/browser-automation-playwright-kit) | Playwright Docker kit, jittered backoff retries, idempotent cross-channel auto-poster queue (`pytest`: 2 passed) |
+| **n8n / Make & CRM Sync** | [**`n8n-crm-sheets-sync-templates`**](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates) | Importable `n8n` workflow JSON + Bitrix24 / AmoCRM / Airtable / Google Sheets sync adapters (`pytest`: 2 passed) |
+| **Landing Pages & Web MVPs** | [**`turnkey-landing-mvp-starter`**](https://github.com/DarkSoft010210/turnkey-landing-mvp-starter) | Responsive landing page, live quote calculator, FastAPI lead-capture API (`pytest`: 1 passed) |
+| **Linux VPS, Docker & Backups** | [**`vps-docker-devops-toolkit`**](https://github.com/DarkSoft010210/vps-docker-devops-toolkit) | Hardened `systemd` unit, cron templates, WAL-safe SQLite backup rotation & disk monitor (`pytest`: 1 passed) |
 
 ---
 
 ## English
 
-I build **turnkey automation tools, Telegram bots & Mini Apps, AI/RAG business assistants, reliable web scrapers, API/CRM integrations, and lightweight web MVPs** — delivered cleanly with Git, automated tests, and Linux VPS / Docker deployment.
+I deliver **project-based freelance software**: Telegram & Discord bots, Telegram Mini Apps (TMA), AI/RAG knowledge-base agents, web parsers & browser bots, n8n/CRM/payment integrations, turnkey landing pages/MVPs, script repairs, and 24/7 Linux VPS / Docker deployments.
 
-### Technical Stack
-- **Languages & Backend:** Python, C++17/20, FastAPI, Flask, REST APIs, Webhooks
-- **Telegram & Discord:** `aiogram`, `pyTelegramBotAPI`, `Telethon`, `discord.py`, Telegram Mini Apps (`WebApp SDK`, HTML/CSS/JS/React), admin panels
-- **AI / LLM & Agents:** OpenAI / Gemini / Claude / OpenRouter APIs, RAG knowledge-base assistants, vector search, AI support/sales bots, structured JSON pipelines
-- **Scraping & Workflow Automation:** Playwright, Selenium, BeautifulSoup4, Scrapy, `httpx`, `n8n` / Make (custom code nodes), price/stock monitors, auto-posters
-- **Data, CRM & Payments:** PostgreSQL, SQLite, Redis, Google Sheets, Excel/CSV, Notion, Airtable, AmoCRM, Bitrix24, Crypto / YooKassa / SBP payment webhooks
-- **DevOps & Deployment:** Linux (Ubuntu), VPS hardening, Docker & Docker Compose, Nginx, SSL (Let's Encrypt), `systemd`, `cron`, GitHub Actions CI
-
-### How I Work
-1. **Clear scope & fixed milestones** — transparent breakdown before coding starts.
-2. **Production-ready handoff** — clean Git repository, `.env.example`, unit tests (`pytest`), and optional turnkey VPS/Docker deployment.
-3. **Payment rails (Global):** Web3 Crypto (`USDT`, `USDC`, `ETH`, `BNB`) or official invoice via **Solar Staff** / **LaborX** / **EasyStaff**.
+- **Complete Stack:** Python, C++17/20, FastAPI, Flask, `aiogram`, `pyTelegramBotAPI`, `Telethon`, `discord.py`, Telegram Mini Apps (`HTML/CSS/JS/React`), OpenAI/Gemini/Claude/OpenRouter APIs & RAG, Playwright, Selenium, BeautifulSoup4, Scrapy, `httpx`, n8n/Make, PostgreSQL, SQLite, Redis, Google Sheets/Excel/Notion/Airtable/AmoCRM/Bitrix24, YooKassa/SBP/Crypto gateways, Linux VPS, Docker, Nginx, SSL, `systemd`, `cron`, Git.
+- **Global Payouts:** Web3 Crypto (`USDT`, `USDC`, `ETH`, `BNB`) or official invoice via **Solar Staff** / **LaborX** / **EasyStaff**.
 
 ---
 
 ## Русский
 
-Разрабатываю под ключ **Telegram-ботов и Mini Apps, AI/RAG-ассистентов, веб-парсеры, интеграции с CRM/API/оплатами, скрипты автоматизации, лендинги/MVP и деплой на Linux VPS**.
+Выполняю **проектные заказы под ключ**: Telegram и Discord-боты, Telegram Mini Apps (TMA), AI/RAG-ассистенты, парсеры и браузерные боты, сценарии `n8n`/Make и интеграции с CRM/таблицами/оплатами, лендинги, MVP, ремонт скриптов и деплой на Linux VPS с Docker/Nginx/SSL.
 
-### Полный технический стек
-- **Языки и бэкенд:** Python, C++, FastAPI, Flask, REST API, webhooks
-- **Боты и Telegram Mini Apps:** `aiogram`, `pyTelegramBotAPI`, `Telethon`, `discord.py`, Telegram Mini Apps (HTML/CSS/JS/React) и админ-панели
-- **AI / LLM-интеграции:** OpenAI / Gemini / Claude / OpenRouter API, RAG-ассистенты по базе знаний, векторный поиск, ИИ-боты поддержки и продаж
-- **Парсинг и автоматизация:** Playwright, Selenium, BeautifulSoup4, Scrapy, `httpx`, сценарии `n8n` / Make с кастомными код-нодами, мониторинг цен и остатков
-- **Базы данных, CRM и оплаты:** SQLite, PostgreSQL, Redis, Google Sheets, Excel/CSV, Notion, Airtable, AmoCRM, Bitrix24, приём оплат ЮKassa / СБП / Crypto
-- **Веб, фиксы и DevOps:** Лендинги и простые MVP, быстрый ремонт и доработка скриптов, деплой на Linux VPS, Docker, Nginx, SSL, `systemd`, `cron`, Git
-
-### Условия работы (РФ)
-- Официальный статус **Самозанятого (НПД)** — предоставляю чек, оплата на карту **МИР / СБП** или через безопасную сделку биржи (**Kwork**, **FreelanceJob**, **Pchel.net**).
-- Чистый код в Git + автотесты + помощь с запуском на вашем сервере 24/7.
+- **Официально (РФ):** статус **Самозанятого (НПД)**, выдача чека, оплата на карту **МИР / СБП** или безопасная сделка (**Kwork**, **FreelanceJob**, **Pchel.net**).
+- **Сдача работы:** чистый Git-репозиторий, `.env.example`, автотесты (`pytest`) и запуск 24/7 на вашем сервере.
