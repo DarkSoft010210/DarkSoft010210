@@ -1,0 +1,37 @@
+name: Developer program / Предложить сервис
+description: Suggest a free developer plan, testing environment or integration for a specific project.
+title: "[Integration] "
+assignees:
+  - DarkSoft010210
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Describe one concrete use of your service in a project here. Please leave out keys, invite codes, personal contacts and private links.
+        Сообщение будет видно всем. Укажите официальный адрес программы и сценарий применения. Не публикуйте ключи, промокоды, контакты и закрытые ссылки.
+  - type: input
+    id: program
+    attributes:
+      label: Service and official program page / Сервис и условия
+      placeholder: "https://example.org/developers"
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Project and use case / Проект и задача
+      description: Which repository would benefit, and what could be tested? Какой проект предлагаете подключить и что в нём можно проверить?
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Free allowance and eligibility / Лимит и условия участия
+      description: Include supported regions, usage caps, expiry and what happens afterwards. Уточните доступность в РФ, срок, лимиты, необходимость карты и условия после окончания бесплатного периода.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        A proposal does not authorize access to any account, deployment or customer data.
+        Предложение не даёт доступа к аккаунтам, серверам или данным заказчиков.

@@ -1,0 +1,26 @@
+name: Вопрос по демо / Demo question
+description: Обсудить пример, его поведение или вариант адаптации. Ask about a demo or suggest an improvement.
+title: "[Demo] "
+assignees:
+  - DarkSoft010210
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Обсуждение публичное. Для примеров используйте вымышленные данные. Оставьте контакты, пароли и рабочие файлы за пределами обсуждения.
+        This thread is public. Use fictional examples and keep contact details, credentials and client files private.
+  - type: input
+    id: example
+    attributes:
+      label: Название или ссылка на демо / Project name or demo URL
+      placeholder: "lighting-catalog-xlsx"
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Задача и ожидаемый результат / Use case and expected result
+      description: Что нужно изменить или проверить? What would you like the demo to do?
+      placeholder: "Как увидеть, какие артикулы исчезли из обновлённого прайса?"
+    validations:
+      required: true
