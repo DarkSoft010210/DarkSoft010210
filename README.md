@@ -4,15 +4,21 @@
 
 ## Примеры в браузере
 
-| Задача | Что попробовать | Исходники |
-|---|---|---|
-| [Каталог с загрузкой Excel](https://darksoft010210.github.io/lighting-catalog-xlsx/?list=T01:2,P02:1) | Измените цену или остаток в XLSX и проверьте, как изменилась подборка светильников. | [FastAPI и SQLite](https://github.com/DarkSoft010210/lighting-catalog-xlsx) |
-| [Заявки из каталога в CRM](https://darksoft010210.github.io/n8n-crm-sheets-sync-templates/) | Повторите пакет. Две сделки сохранят сумму 73 400 ₽. Откройте конфликт и сравните состав заявок. | [n8n и Python](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates) |
-| [Заказы в Telegram-магазине](https://darksoft010210.github.io/telegram-shop-yookassa-bot/) | Оформите заказ, повторите отправку и проверьте CSV. Затем отмените заказ. | [aiogram и SQLite](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot) |
+Для проверки не нужны Excel, Telegram или доступ к CRM. Демо используют вымышленные данные, не отправляют сообщения и не принимают платежи. Боты и серверные части запускаются отдельно по инструкциям в репозиториях.
 
-Попробуйте передать данные между проектами. В каталоге нажмите «Сформировать заявку», скачайте JSON и дважды загрузите его в журнал CRM. Вторая загрузка не создаст новую сделку.
+**[Каталог света из Excel](https://darksoft010210.github.io/lighting-catalog-xlsx/?list=T01:2,P02:1)** · [Код: FastAPI и SQLite](https://github.com/DarkSoft010210/lighting-catalog-xlsx)
 
-Данные вымышлены. В браузере не списываются деньги и не отправляются сообщения. Боты и серверные части запускаются отдельно по инструкциям в репозиториях.
+Закройте подборку и нажмите «Прайс» → «Проверить пример» → «Применить изменения». Снова откройте подборку. Те же три светильника теперь стоят **42 500 ₽ вместо 43 700 ₽**.
+
+**[Проверка заявок для CRM](https://darksoft010210.github.io/n8n-crm-sheets-sync-templates/)** · [Сценарий n8n и код на Python](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates)
+
+Нажмите «Повторить пакет» и скачайте CSV. В файле **две заявки на общую сумму 73 400 ₽**, без дублей. В разделе «Проверить» откройте конфликт и сравните изменённую заявку с исходной.
+
+**Из каталога в CRM.** В подборке нажмите «Сформировать заявку» → «Скачать заявку в JSON». В журнале заявок нажмите «Загрузить JSON» и выберите файл. Повторите с тем же файлом. Сначала появится «Готово», затем «Повтор». Сумма увеличится только один раз.
+
+**[Заказы в Telegram-магазине](https://darksoft010210.github.io/telegram-shop-yookassa-bot/)** · [Код бота: aiogram и SQLite](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot)
+
+Оформите заказ на две упаковки кофе «Кения» и нажмите «Повторить отправку». В журнале останется **один заказ на 2 300 ₽**. Отмените его: сумма активных заказов станет нулевой, а в CSV сохранится строка со статусом `cancelled`.
 
 Другие направления — [поддержка по базе знаний](https://github.com/DarkSoft010210/ai-rag-telegram-assistant), [Discord](https://github.com/DarkSoft010210/discord-community-moderation-bot), [сравнение цен](https://github.com/DarkSoft010210/price-monitor-automation), [автоматизация браузера](https://github.com/DarkSoft010210/browser-automation-playwright-kit), [лендинги](https://github.com/DarkSoft010210/turnkey-landing-mvp-starter), [учёт заявок](https://github.com/DarkSoft010210/telegram-lead-monitor-crm) и [резервные копии](https://github.com/DarkSoft010210/vps-docker-devops-toolkit).
 
@@ -22,7 +28,9 @@
 
 Интересны тестовые среды для API, облачные ресурсы для запуска примеров и проверка интерфейсов на разных устройствах. Укажите проект, ссылку на официальные условия, лимиты и доступность в России. Обсуждение публичное. Пожалуйста, не присылайте ключи и данные клиентов.
 
-**English.** I build bots, web apps and data integrations. The demos use fictional data. Each repository explains how to reproduce the example locally. If you run a developer program, [suggest a concrete integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml) with a link to the official terms, supported regions and free quota. The thread is public.
+**English.** I build bots, web apps and data integrations. See how a [spreadsheet update affects a quote](https://github.com/DarkSoft010210/lighting-catalog-xlsx#english), how [five submissions produce two CRM drafts](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates#english), or how [the shop handles a duplicate order submission](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot#english). The browser demos use fictional data.
+
+If you run a developer program, [suggest a concrete integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml) with a link to the official terms, supported regions and free quota. The thread is public.
 
 <details>
 <summary>Технологии по направлениям · Technology stack</summary>
