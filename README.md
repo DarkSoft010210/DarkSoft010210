@@ -1,6 +1,6 @@
 # Сайты, боты и автоматизация
 
-**[Открыть 12 демо](https://darksoft010210.github.io/)** · [English gallery](https://darksoft010210.github.io/?lang=en) · [Для сервисов](https://darksoft010210.github.io/programs.html) · [Задать вопрос](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=demo-question.yml)
+**[Открыть 13 демо](https://darksoft010210.github.io/)** · [English gallery](https://darksoft010210.github.io/?lang=en) · [Для сервисов](https://darksoft010210.github.io/programs.html) · [Задать вопрос](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=demo-question.yml)
 
 [![Каталог света, сверка прайсов, запись в фотостудию, магазин кофе и конструктор стеллажей](examples.png)](https://darksoft010210.github.io/)
 
@@ -35,19 +35,21 @@
 
 ## Подборки по задачам
 
-[Каталог, прайс и CRM](https://darksoft010210.github.io/?pick=lighting,pricebook,intake) · [Сбор цен и закупка](https://darksoft010210.github.io/?pick=collector,suppliers) · [Сайты и расчёт стоимости](https://darksoft010210.github.io/?pick=booking,shelf) · [Поддержка и обработка заявок](https://darksoft010210.github.io/?pick=support,inbox,discord) · [Заказы и резервные копии](https://darksoft010210.github.io/?pick=coffee,restore)
+[Каталог, прайс и CRM](https://darksoft010210.github.io/?pick=lighting,pricebook,intake) · [Вебхуки и дубли в CRM](https://darksoft010210.github.io/?pick=intake,webhooks) · [Сбор цен и закупка](https://darksoft010210.github.io/?pick=collector,suppliers) · [Сайты и расчёт стоимости](https://darksoft010210.github.io/?pick=booking,shelf) · [Поддержка и обработка заявок](https://darksoft010210.github.io/?pick=support,inbox,discord) · [Заказы и резервные копии](https://darksoft010210.github.io/?pick=coffee,restore)
 
-## Pricebook Diff · MIT
+## Открытые инструменты под MIT
 
-[Утилита для сверки прайсов](https://github.com/DarkSoft010210/pricebook-diff) сравнивает два CSV в браузере или командной строке. [Посмотрите спорные строки](https://darksoft010210.github.io/pricebook-diff/?filter=review) или [скачайте выпуск 1.0.0](https://github.com/DarkSoft010210/pricebook-diff/releases/tag/v1.0.0). Файлы обрабатываются локально.
+[Pricebook Diff](https://github.com/DarkSoft010210/pricebook-diff) сравнивает два CSV в браузере или командной строке. [Посмотрите спорные строки](https://darksoft010210.github.io/pricebook-diff/?filter=review) или [скачайте выпуск 1.0.0](https://github.com/DarkSoft010210/pricebook-diff/releases/tag/v1.0.0). Файлы обрабатываются локально.
+
+[DeliveryDiff](https://github.com/DarkSoft010210/deliverydiff) находит расхождения в повторных вебхуках. В [примере с заказом](https://darksoft010210.github.io/deliverydiff/) сумма выросла с 2 490 до 2 790 ₽, хотя номер события остался прежним. [Выпуск 1.0.1](https://github.com/DarkSoft010210/deliverydiff/releases/tag/v1.0.1) включает автономную страницу и библиотеку JavaScript с типами для TypeScript.
 
 ## Предложения сервисов · Developer programs
 
-Интересуют проверки на телефонах, тестовая CRM и хранилище с API S3. [Три сценария интеграции](https://darksoft010210.github.io/programs.html) и [форма предложения](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml). Укажите официальные условия, лимит, срок и доступность в России. Обсуждение публичное. Не публикуйте ключи и данные клиентов.
+Интересуют проверки на телефонах, тестовая CRM, хранилище S3 и площадка для [демо API справочной](https://github.com/DarkSoft010210/ai-rag-telegram-assistant/blob/main/examples/support.openapi.json). [Три сценария интеграции](https://darksoft010210.github.io/programs.html) и [форма предложения](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml). Укажите официальные условия, лимит, срок и доступность в России. Обсуждение публичное. Не публикуйте ключи и данные клиентов.
 
 **English.** [Browse the demos](https://darksoft010210.github.io/?lang=en) or [compare two price lists](https://darksoft010210.github.io/pricebook-diff/?lang=en&filter=review) in your browser. See how a [spreadsheet update affects a quote](https://github.com/DarkSoft010210/lighting-catalog-xlsx#english), how [five submissions produce two CRM drafts](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates#english), or how [the shop handles a duplicate order](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot#english). All examples use fictional data.
 
-If you run a developer program, [see three test cases](https://darksoft010210.github.io/programs-en.html) and [suggest an integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml). GitHub issues are public.
+[DeliveryDiff](https://darksoft010210.github.io/deliverydiff/?lang=en) checks webhook retries locally. I’m also looking for a place to host the [standalone support API](https://github.com/DarkSoft010210/ai-rag-telegram-assistant/blob/main/src/support_api.py) with synthetic data. If you run a developer program, [see three test cases](https://darksoft010210.github.io/programs-en.html) and [suggest an integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml). GitHub issues are public.
 
 <details>
 <summary>Технологии по направлениям · Technology stack</summary>
