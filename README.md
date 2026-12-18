@@ -1,36 +1,53 @@
-# DarkSoft010210
+# Сайты, боты и автоматизация
 
-Разрабатываю ботов и веб-приложения на Python и C++. Связываю каталоги, таблицы и CRM. Ниже можно проверить, как программа обрабатывает изменившийся прайс, повторную заявку или отмену заказа.
+**[Открыть 12 демо](https://darksoft010210.github.io/)** · [English gallery](https://darksoft010210.github.io/?lang=en) · [Для сервисов](https://darksoft010210.github.io/programs.html) · [Задать вопрос](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=demo-question.yml)
 
-## Примеры в браузере
+[![Каталог света, сверка прайсов, запись в фотостудию, магазин кофе и конструктор стеллажей](examples.png)](https://darksoft010210.github.io/)
 
-Для проверки не нужны Excel, Telegram или доступ к CRM. Демо используют вымышленные данные, не отправляют сообщения и не принимают платежи. Боты и серверные части запускаются отдельно по инструкциям в репозиториях.
+Разрабатываю на Python и C++. Связываю сайты и ботов с таблицами, CRM и платёжными сервисами. В витрине можно пройти путь покупателя и проверить, что увидит менеджер, если изменится цена или заявка придёт дважды.
 
-**[Каталог света из Excel](https://darksoft010210.github.io/lighting-catalog-xlsx/?list=T01:2,P02:1)** · [Код: FastAPI и SQLite](https://github.com/DarkSoft010210/lighting-catalog-xlsx)
+## Что попробовать
 
-Закройте подборку и нажмите «Прайс» → «Проверить пример» → «Применить изменения». Снова откройте подборку. Те же три светильника теперь стоят **42 500 ₽ вместо 43 700 ₽**.
+[**Каталог с загрузкой Excel**](https://darksoft010210.github.io/lighting-catalog-xlsx/?list=T01:2,P02:1) — закройте подборку, нажмите «Прайс» и примените пример. Стоимость изменится с 43 700 до 42 500 ₽. Сформируйте заявку и дважды загрузите файл JSON в [журнал CRM](https://darksoft010210.github.io/n8n-crm-sheets-sync-templates/). Повтор не создаст новую сделку.
 
-**[Проверка заявок для CRM](https://darksoft010210.github.io/n8n-crm-sheets-sync-templates/)** · [Сценарий n8n и код на Python](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates)
+[**Запись в фотостудию**](https://darksoft010210.github.io/studio-booking-calendar/?room=sun) — выберите два часа, поделитесь ссылкой на время и подтвердите бронь. Перенесите съёмку и скачайте обновлённое событие для календаря.
 
-Нажмите «Повторить пакет» и скачайте CSV. В файле **две заявки на общую сумму 73 400 ₽**, без дублей. В разделе «Проверить» откройте конфликт и сравните изменённую заявку с исходной.
+[**Магазин в Telegram Mini App**](https://darksoft010210.github.io/telegram-shop-yookassa-bot/?mini=1&sku=brazil&qty=2) — откройте ответ бота, подтвердите заказ в демо и повторите отправку. В CSV останется одна строка на 1 780 ₽.
 
-**Из каталога в CRM.** В подборке нажмите «Сформировать заявку» → «Скачать заявку в JSON». В журнале заявок нажмите «Загрузить JSON» и выберите файл. Повторите с тем же файлом. Сначала появится «Готово», затем «Повтор». Сумма увеличится только один раз.
+Для проверки не нужны Excel, Telegram или доступ к CRM. Данные вымышлены. Списаний, отправки сообщений и реальных броней нет. В каждом репозитории есть инструкция по запуску.
 
-**[Заказы в Telegram-магазине](https://darksoft010210.github.io/telegram-shop-yookassa-bot/)** · [Код бота: aiogram и SQLite](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot)
+<details>
+<summary>Как проверить прайс, повторы в CRM и отмену заказа</summary>
 
-Оформите заказ на две упаковки кофе «Кения» и нажмите «Повторить отправку». В журнале останется **один заказ на 2 300 ₽**. Отмените его: сумма активных заказов станет нулевой, а в CSV сохранится строка со статусом `cancelled`.
+**[Каталог света](https://darksoft010210.github.io/lighting-catalog-xlsx/?list=T01:2,P02:1)** · [FastAPI и SQLite](https://github.com/DarkSoft010210/lighting-catalog-xlsx)
 
-Другие направления — [поддержка по базе знаний](https://github.com/DarkSoft010210/ai-rag-telegram-assistant), [Discord](https://github.com/DarkSoft010210/discord-community-moderation-bot), [сравнение цен](https://github.com/DarkSoft010210/price-monitor-automation), [автоматизация браузера](https://github.com/DarkSoft010210/browser-automation-playwright-kit), [лендинги](https://github.com/DarkSoft010210/turnkey-landing-mvp-starter), [учёт заявок](https://github.com/DarkSoft010210/telegram-lead-monitor-crm) и [резервные копии](https://github.com/DarkSoft010210/vps-docker-devops-toolkit).
+Закройте подборку и выберите «Прайс» → «Проверить пример» → «Применить изменения». Снова откройте подборку. Те же три светильника теперь стоят 42 500 ₽ вместо 43 700 ₽. Нажмите «Сформировать заявку» → «Скачать заявку в JSON».
+
+**[Журнал CRM](https://darksoft010210.github.io/n8n-crm-sheets-sync-templates/)** · [Сценарий n8n и Python](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates)
+
+Откройте журнал в новой вкладке. Нажмите «Повторить пакет» и скачайте CSV. В нём две заявки на 73 400 ₽. В разделе «Проверить» сравните изменённую заявку с исходной. Через «Загрузить JSON» выберите файл из каталога дважды. Сначала появится «Готово», затем «Повтор». Итого три заявки на 115 900 ₽.
+
+**[Заказы в магазине](https://darksoft010210.github.io/telegram-shop-yookassa-bot/)** · [aiogram и SQLite](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot)
+
+Оформите заказ на две упаковки кофе «Кения» и нажмите «Повторить отправку». В журнале останется один заказ на 2 300 ₽. Отмените его. Сумма активных заказов станет нулевой, а в CSV сохранится строка со статусом `cancelled`.
+
+</details>
+
+## Подборки по задачам
+
+[Каталог, прайс и CRM](https://darksoft010210.github.io/?pick=lighting,pricebook,intake) · [Сбор цен и закупка](https://darksoft010210.github.io/?pick=collector,suppliers) · [Сайты и расчёт стоимости](https://darksoft010210.github.io/?pick=booking,shelf) · [Поддержка и обработка заявок](https://darksoft010210.github.io/?pick=support,inbox,discord) · [Заказы и резервные копии](https://darksoft010210.github.io/?pick=coffee,restore)
+
+## Pricebook Diff · MIT
+
+[Утилита для сверки прайсов](https://github.com/DarkSoft010210/pricebook-diff) сравнивает два CSV в браузере или командной строке. [Посмотрите спорные строки](https://darksoft010210.github.io/pricebook-diff/?filter=review) или [скачайте выпуск 1.0.0](https://github.com/DarkSoft010210/pricebook-diff/releases/tag/v1.0.0). Файлы обрабатываются локально.
 
 ## Предложения сервисов · Developer programs
 
-[Предложить интеграцию](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml) · [Задать вопрос по демо](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=demo-question.yml)
+Интересуют проверки на телефонах, тестовая CRM и хранилище с API S3. [Три сценария интеграции](https://darksoft010210.github.io/programs.html) и [форма предложения](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml). Укажите официальные условия, лимит, срок и доступность в России. Обсуждение публичное. Не публикуйте ключи и данные клиентов.
 
-Интересны тестовые среды для API, облачные ресурсы для запуска примеров и проверка интерфейсов на разных устройствах. Укажите проект, ссылку на официальные условия, лимиты и доступность в России. Обсуждение публичное. Пожалуйста, не присылайте ключи и данные клиентов.
+**English.** [Browse the demos](https://darksoft010210.github.io/?lang=en) or [compare two price lists](https://darksoft010210.github.io/pricebook-diff/?lang=en&filter=review) in your browser. See how a [spreadsheet update affects a quote](https://github.com/DarkSoft010210/lighting-catalog-xlsx#english), how [five submissions produce two CRM drafts](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates#english), or how [the shop handles a duplicate order](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot#english). All examples use fictional data.
 
-**English.** I build bots, web apps and data integrations. See how a [spreadsheet update affects a quote](https://github.com/DarkSoft010210/lighting-catalog-xlsx#english), how [five submissions produce two CRM drafts](https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates#english), or how [the shop handles a duplicate order submission](https://github.com/DarkSoft010210/telegram-shop-yookassa-bot#english). The browser demos use fictional data.
-
-If you run a developer program, [suggest a concrete integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml) with a link to the official terms, supported regions and free quota. The thread is public.
+If you run a developer program, [see three test cases](https://darksoft010210.github.io/programs-en.html) and [suggest an integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml). GitHub issues are public.
 
 <details>
 <summary>Технологии по направлениям · Technology stack</summary>
